@@ -1,13 +1,15 @@
 Summary:	SafeInt - C++ class library for safe integer arithmetic
 Summary(pl.UTF-8):	SafeInt - biblioteka klas C++ do bezpiecznej arytmetyki całkowitoliczbowej
 Name:		safeint
-Version:	3.24
+Version:	3.0.30
 Release:	1
+# versions 3.0.z (for 19 <= z <= 24) were tagged as 3.z
+Epoch:		1
 License:	MIT
 Group:		Development/Libraries
 #Source0Download: https://github.com/dcleblanc/SafeInt/tags
 Source0:	https://github.com/dcleblanc/SafeInt/archive/%{version}/SafeInt-%{version}.tar.gz
-# Source0-md5:	2ea98ebb310e3e273602f49977fc5ae4
+# Source0-md5:	d469acb5f9f6d7888cb1c1a9d82b592e
 URL:		https://github.com/dcleblanc/SafeInt
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
@@ -37,6 +39,7 @@ Plik nagłówkowy biblioteki SafeInt.
 
 %install
 rm -rf $RPM_BUILD_ROOT
+
 install -Dp SafeInt.hpp $RPM_BUILD_ROOT%{_includedir}/SafeInt/SafeInt.hpp
 
 %clean
